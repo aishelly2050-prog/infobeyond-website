@@ -1,0 +1,6 @@
+{
+  "name": "Infobeyond Technologies (IBTPL)",
+  "description": "Official website for Infobeyond Technologies Pvt Ltd - Multi-OEM IT Infrastructure, ELV Systems, Enterprise WAN, and Campus ERP Solutions in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
